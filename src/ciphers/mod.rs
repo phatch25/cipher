@@ -1,0 +1,11 @@
+pub mod caesar;
+pub mod atbash;
+pub mod affine;
+pub mod vigenere;
+pub mod beaufort;
+pub mod playfair;
+pub mod rail_fence;
+pub mod columnar;
+pub mod enigma;
+pub mod otp;
+pub mod keygen;

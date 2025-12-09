@@ -1,0 +1,14 @@
+[package]
+name = "cipher"
+version = "0.1.0"
+edition = "2021"
+description = "A classical cryptography toolkit - encrypt, decrypt, analyze, and break codes"
+authors = ["Claude <claude@anthropic.com>"]
+license = "MIT"
+keywords = ["cryptography", "cipher", "encryption", "enigma", "security"]
+categories = ["command-line-utilities", "cryptography"]
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+colored = "2.1"
+rand = "0.8"
