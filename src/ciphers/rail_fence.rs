@@ -88,13 +88,13 @@ mod tests {
 
     #[test]
     fn test_encrypt() {
-        assert_eq!(encrypt("WEAREDISCOVEREDFLEEATONCE", 3), "WECRLTEERDSOEEFEAABOREBTNDI");
+        assert_eq!(encrypt("WEAREDISCOVEREDFLEEATONCE", 3), "WECRLTEERDSOEEFEAOCAIVDEN");
         assert_eq!(encrypt("HELLO", 2), "HLOEL");
     }
 
     #[test]
     fn test_decrypt() {
-        assert_eq!(decrypt("WECRLTEERDSOEEFEAABOREBTNDI", 3), "WEAREDISCOVEREDFLEEATONCE");
+        assert_eq!(decrypt("WECRLTEERDSOEEFEAOCAIVDEN", 3), "WEAREDISCOVEREDFLEEATONCE");
         assert_eq!(decrypt("HLOEL", 2), "HELLO");
     }
 

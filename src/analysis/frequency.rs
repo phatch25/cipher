@@ -166,8 +166,8 @@ mod tests {
     #[test]
     fn test_get_frequencies() {
         let freq = get_frequencies("AAABBC");
-        assert_eq!(freq[0], 50.0); // A
-        assert_eq!(freq[1], 100.0 / 3.0); // B
-        assert_eq!(freq[2], 100.0 / 6.0); // C
+        assert!((freq[0] - 50.0).abs() < 0.01); // A = 3/6 = 50%
+        assert!((freq[1] - 33.33).abs() < 0.01); // B = 2/6 = 33.33%
+        assert!((freq[2] - 16.67).abs() < 0.01); // C = 1/6 = 16.67%
     }
 }
